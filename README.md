@@ -1,39 +1,14 @@
-# 🏠 EasyProxy per Home Assistant OS
+# EasyProxy per Home Assistant OS
 
-**Universal HLS/M3U8 Proxy & Stream Extractor**
+Add-on che usa l'immagine originale `ghcr.io/realbestia1/easyproxy:latest`.
 
-[![Home Assistant Add-on](https://img.shields.io/badge/Home%20Assistant-Add--on-blue)](https://www.home-assistant.io/addons/)
+## Installazione
+- Da GitHub: carica questi file in un repository pubblico, poi in Home Assistant: Impostazioni > App (Add-on) > Store > menu ⋮ > Repository.
+- In locale: copia la cartella `easyproxy` in `/addons`, poi nello Store scegli "Controlla aggiornamenti".
 
-## ✨ Cosa fa
+Imposta `api_password`, avvia, apri `http://IP_DI_HA:7860/admin`.
 
-- 🌐 Proxy Universale: HLS, M3U8, DASH
-- 🔓 Supporto DRM: ClearKey
-- 🔐 Extractor: Vavoo, DaddyliveHD, VixSrc
-- 📼 DVR Integrato
-- 🛠️ Playlist Builder
-- ☁️ VPN: WARP, Tor, NordVPN
+## Aggiornare
+Pagina dell'add-on > Ricompila (Rebuild). Terminale: `ha apps rebuild <slug>`.
 
-## 🚀 Installazione
-
-1. HA → Impostazioni → Componenti aggiuntivi
-2. ⋮ → Repository → `https://github.com/MLnalis/ha-easyproxy`
-3. Installa **EasyProxy**
-
-## ⚙️ Configurazione
-
-```yaml
-port: 7860
-api_password: "password_sicura"
-```
-
-## 📖 Utilizzo
-
-- Dashboard: `http://[IP-HA]:7860`
-- Admin: `http://[IP-HA]:7860/admin`
-
-## 📄 License
-
-MIT License
-
----
-Progetto originale: [realbestia1/EasyProxy](https://github.com/realbestia1/EasyProxy)
+Dati e configurazione restano in `/data`. Le registrazioni non sono incluse nei backup.
