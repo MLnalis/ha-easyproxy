@@ -1,0 +1,28 @@
+name: EasyProxy
+version: "1.0.0"
+slug: easyproxy
+description: Proxy HLS/M3U8/MPD (immagine originale realbestia1/EasyProxy)
+url: https://github.com/realbestia1/EasyProxy
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+ports:
+  7860/tcp: 7860
+ports_description:
+  7860/tcp: Proxy e interfaccia web
+webui: http://[HOST]:[PORT:7860]/admin
+watchdog: http://[HOST]:[PORT:7860]/health
+backup_exclude:
+  - recordings
+options:
+  api_password: null
+  admin_password: ""
+  warp_license_key: ""
+  disable_home_page: false
+schema:
+  api_password: password
+  admin_password: password?
+  warp_license_key: password?
+  disable_home_page: bool
