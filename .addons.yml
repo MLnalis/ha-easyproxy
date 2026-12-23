@@ -1,7 +1,0 @@
----
-channel: stable
-addons:
-  easyproxy:
-    repository: mlnalis/ha-easyproxy
-    target: easyproxy
-    image: ghcr.io/realbestia1/easyproxy
